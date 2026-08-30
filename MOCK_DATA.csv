@@ -1,0 +1,1001 @@
+data,descreption,category,amount
+10/06/2026,Garden,Toys,$1496.93
+13/05/2026,Garden,Baby,$993.45
+01/08/2026,Food - Snacks,Computers,$1537.00
+07/06/2026,Food - Bakery,Sports,$1229.03
+12/05/2026,Kitchen,Health,$897.70
+15/07/2026,Food - Condiments,Books,$1542.33
+21/05/2026,Outdoor,Music,$1889.39
+15/06/2026,Food - Grains,Garden,$1251.91
+02/08/2026,Garden,Grocery,$1673.21
+17/05/2026,Office,Music,$425.81
+29/04/2026,Food - Vegetables,Outdoors,$754.31
+03/06/2026,Food - Frozen Meals,Health,$359.87
+20/05/2026,Food - Baking,Sports,$1156.94
+01/07/2026,Smart Home,Industrial,$573.81
+10/08/2026,Food - Breakfast,Kids,$514.49
+09/07/2026,Home,Games,$875.65
+02/06/2026,Food - Frozen,Grocery,$1728.39
+18/06/2026,Kitchen,Garden,$1125.88
+04/02/2026,Food - Meat,Movies,$1029.44
+23/08/2026,Food - Prepared Foods,Clothing,$633.10
+25/07/2026,Food - Snacks,Grocery,$1752.11
+05/06/2026,Food - Seafood,Shoes,$704.50
+07/03/2026,Kitchen,Industrial,$675.90
+18/04/2026,Food - Meat,Computers,$773.90
+27/07/2026,Food - Beverages,Tools,$1948.94
+25/03/2026,Food - Beverages,Games,$1467.85
+12/05/2026,Food - Spreads,Tools,$152.95
+10/06/2026,Kitchen,Toys,$22.90
+05/08/2026,Food - Frozen Foods,Computers,$1519.42
+11/02/2026,Food - Frozen Desserts,Garden,$19.23
+08/05/2026,Audio,Sports,$1703.72
+18/08/2026,Food - Frozen Foods,Movies,$1497.56
+28/03/2026,Food - Grains,Movies,$484.46
+08/02/2026,Smart Home,Outdoors,$509.94
+18/02/2026,Food - Frozen Meals,Toys,$1451.65
+07/04/2026,Food - Bread,Electronics,$573.95
+01/05/2026,Food - Bakery,Garden,$310.87
+20/08/2026,Food - Breakfast,Jewelry,$142.09
+01/07/2026,Food - Canned Goods,Home,$511.08
+24/02/2026,Clothing - Footwear,Toys,$1142.61
+22/07/2026,Food - Condiments,Toys,$1948.42
+08/08/2026,Kitchen,Music,$476.28
+24/03/2026,Photography,Electronics,$1095.71
+29/08/2026,Audio,Beauty,$1164.39
+30/05/2026,Food - Baking Goods,Jewelry,$858.52
+13/02/2026,Food - Baked Goods,Shoes,$297.86
+18/03/2026,Food - Snacks,Baby,$1189.13
+11/03/2026,Office,Computers,$422.75
+19/07/2026,Outdoor,Jewelry,$1929.58
+12/07/2026,Outdoor,Beauty,$1082.05
+01/04/2026,Food - Baking,Jewelry,$1495.50
+14/05/2026,Accessories,Garden,$426.70
+21/03/2026,Food - Baking & Cooking,Books,$697.15
+07/07/2026,Food - Condiments,Baby,$1400.31
+30/07/2026,Food - Beverages,Automotive,$1944.10
+23/04/2026,Automotive,Games,$335.41
+06/08/2026,Electronics,Outdoors,$1318.17
+05/06/2026,Food - Breakfast,Jewelry,$1537.04
+22/04/2026,Electronics,Games,$1216.10
+16/07/2026,Food - Snacks,Home,$1559.90
+14/04/2026,Food - Snacks,Books,$1728.81
+23/05/2026,Gaming,Jewelry,$242.60
+17/08/2026,Home,Jewelry,$209.61
+24/07/2026,Toys,Tools,$1043.48
+01/08/2026,Food - Grocery,Jewelry,$1823.49
+30/01/2026,Home Appliances,Shoes,$1072.50
+04/04/2026,Food - Snacks,Tools,$760.39
+22/06/2026,Food - Meat,Outdoors,$1508.63
+07/04/2026,Food - Grocery,Outdoors,$920.62
+29/05/2026,Food - Frozen Foods,Baby,$1289.20
+23/02/2026,Food - Prepared Meals,Health,$1083.27
+07/08/2026,Food - Snacks,Electronics,$513.63
+02/02/2026,Health,Music,$1505.42
+19/04/2026,Pets,Health,$907.44
+18/04/2026,Food - Pasta,Shoes,$929.29
+20/07/2026,Food - Desserts,Toys,$804.57
+17/02/2026,Clothing - Tops,Shoes,$182.14
+16/03/2026,Food - Spices,Garden,$989.79
+07/02/2026,Food - Pasta,Baby,$179.46
+05/08/2026,Food - Meat,Books,$231.18
+28/04/2026,Food - Frozen Foods,Beauty,$1517.52
+17/05/2026,Kitchen,Outdoors,$152.98
+24/05/2026,Food - Produce,Computers,$1580.65
+26/02/2026,Kitchen,Outdoors,$1224.22
+16/08/2026,Outdoor,Toys,$396.28
+30/05/2026,Food - Bread,Automotive,$785.42
+14/02/2026,Toys,Outdoors,$250.06
+07/04/2026,Outdoor,Jewelry,$317.36
+14/08/2026,Food - Beverages,Clothing,$903.20
+31/01/2026,Food - Frozen Food,Books,$1251.42
+16/08/2026,Outdoor,Sports,$1597.48
+12/02/2026,Outdoor,Movies,$98.84
+10/05/2026,Clothing - Footwear,Tools,$1863.04
+13/02/2026,Garden,Clothing,$1499.74
+13/08/2026,Automotive,Jewelry,$983.99
+27/03/2026,Pets,Automotive,$1941.66
+04/07/2026,Kitchen,Automotive,$1731.54
+03/07/2026,Clothing - Activewear,Movies,$1032.93
+19/05/2026,Office,Automotive,$1781.43
+25/04/2026,Kitchen,Movies,$1100.83
+23/02/2026,Fitness,Tools,$771.52
+05/06/2026,Clothing - Loungewear,Games,$452.90
+28/08/2026,Food - Produce,Garden,$1121.08
+27/03/2026,Smart Home,Industrial,$750.84
+19/06/2026,Food - Snacks,Kids,$1772.08
+25/06/2026,Food - Meats,Home,$50.23
+28/02/2026,Kitchen,Automotive,$845.39
+16/04/2026,Food - Sides,Clothing,$1927.78
+15/05/2026,Electronics,Automotive,$1870.15
+05/04/2026,Food - Snacks,Garden,$348.41
+23/02/2026,Kitchen,Games,$1855.22
+29/08/2026,Food - Seafood,Kids,$1519.24
+07/02/2026,Kitchen,Sports,$459.06
+09/05/2026,Art Supplies,Health,$388.96
+09/05/2026,Food - Snacks,Sports,$581.00
+20/04/2026,Food - Frozen,Toys,$300.71
+29/06/2026,Home,Games,$1473.78
+17/02/2026,Smart Home,Sports,$878.27
+17/04/2026,Clothing - Activewear,Music,$1724.21
+26/05/2026,Food - Snacks,Clothing,$987.85
+09/02/2026,Food - Bakery,Health,$392.35
+18/08/2026,Health,Baby,$1269.51
+18/05/2026,Home,Beauty,$1000.18
+14/04/2026,Home,Grocery,$1171.20
+04/02/2026,Health,Computers,$44.95
+18/05/2026,Clothing - Accessories,Garden,$206.55
+04/04/2026,Home,Baby,$1994.25
+15/02/2026,Food - Snacks,Tools,$133.54
+17/04/2026,Food - Condiments,Computers,$25.62
+12/08/2026,Food - Dips,Home,$938.83
+27/05/2026,Kitchen,Jewelry,$1718.30
+30/06/2026,Kitchen,Beauty,$1450.07
+03/07/2026,Food - Spices,Health,$1657.85
+08/04/2026,Kitchen,Jewelry,$806.36
+11/07/2026,Outdoor,Movies,$947.50
+03/03/2026,Kitchen,Sports,$1217.94
+27/02/2026,Food - Cereal,Shoes,$582.55
+06/02/2026,Food - Frozen Desserts,Clothing,$782.40
+06/02/2026,Food - Baking,Kids,$209.88
+16/07/2026,Clothing - Dresses,Health,$438.58
+24/02/2026,Food - Beverages,Movies,$611.22
+18/02/2026,Kitchen,Shoes,$683.59
+02/08/2026,Electronics,Automotive,$521.91
+31/01/2026,Food - Beverages,Automotive,$57.78
+09/08/2026,Kitchen,Beauty,$1372.72
+08/08/2026,Outdoor,Movies,$716.52
+02/02/2026,Food - Canned Goods,Shoes,$1275.50
+13/07/2026,Home,Garden,$339.55
+29/08/2026,Kitchen,Toys,$1336.11
+23/06/2026,Food - Grains,Industrial,$1205.42
+10/07/2026,Food - Breakfast Foods,Clothing,$141.54
+26/03/2026,Tools,Movies,$946.57
+26/02/2026,Food - Bakery,Music,$1937.20
+21/04/2026,Pets,Jewelry,$1918.57
+13/03/2026,Outdoor,Beauty,$1024.02
+30/01/2026,Photography,Music,$1905.49
+28/03/2026,Food - Breakfast,Electronics,$1621.19
+27/07/2026,Kitchen,Grocery,$954.77
+03/06/2026,Clothing - Footwear,Kids,$558.91
+02/03/2026,Food - Beverages,Kids,$1623.04
+14/06/2026,Food - Dairy,Grocery,$11.03
+19/05/2026,Kitchen,Home,$1206.86
+03/03/2026,Food - Household,Kids,$1941.06
+27/07/2026,Outdoor,Outdoors,$1322.68
+07/04/2026,Food - Grains,Outdoors,$1565.85
+22/07/2026,Home Appliances,Outdoors,$1062.95
+21/07/2026,Food - Pasta,Music,$405.20
+01/03/2026,Office,Baby,$1472.99
+31/05/2026,Pets,Toys,$1103.55
+11/03/2026,Fitness,Automotive,$1851.03
+15/06/2026,Fitness,Jewelry,$188.29
+11/08/2026,Home Improvement,Baby,$98.88
+16/03/2026,Clothing - Dresses,Games,$1441.62
+20/04/2026,Food - Canned Goods,Grocery,$159.10
+20/02/2026,Food - Snacks,Grocery,$1109.71
+24/05/2026,Audio,Industrial,$1389.96
+10/04/2026,Electronics,Shoes,$1551.62
+04/06/2026,Food - Snacks,Health,$294.75
+26/02/2026,Food - Snacks,Beauty,$1947.21
+28/05/2026,Clothing,Baby,$1894.74
+18/02/2026,Fitness,Toys,$745.19
+21/04/2026,Food - Frozen Food,Home,$421.75
+29/04/2026,Smart Home,Industrial,$1886.63
+14/08/2026,Outdoor,Health,$588.63
+03/04/2026,Pets,Games,$1633.36
+30/04/2026,Pets,Music,$97.62
+14/06/2026,Food - Snacks,Baby,$1992.58
+17/06/2026,Outdoor,Outdoors,$237.76
+26/07/2026,Food - Condiments,Electronics,$1058.16
+04/05/2026,Garden,Electronics,$1838.46
+12/03/2026,Food - Sauces,Outdoors,$1794.04
+29/08/2026,Kitchen,Kids,$1824.71
+21/02/2026,Clothing - Dresses,Baby,$1509.49
+28/08/2026,Food - Beverages,Movies,$641.42
+21/07/2026,Clothing - Dresses,Sports,$1.90
+16/07/2026,Office,Sports,$1700.83
+08/04/2026,Electronics,Kids,$1822.21
+25/03/2026,Food - Grains,Tools,$1247.75
+28/06/2026,Food - Snacks,Automotive,$297.87
+19/06/2026,Health,Health,$529.10
+21/07/2026,Art Supplies,Electronics,$1280.70
+15/04/2026,Wearable Tech,Beauty,$394.96
+13/04/2026,Clothing - Accessories,Baby,$1571.97
+10/08/2026,Food - Marinades,Tools,$403.08
+01/08/2026,Food - Snacks,Computers,$1314.55
+23/04/2026,Kitchen,Grocery,$1421.86
+03/06/2026,Food - Beverages,Computers,$1185.49
+25/06/2026,Food - Bakery,Books,$1314.98
+29/07/2026,Food - Condiments,Beauty,$664.80
+03/04/2026,Food,Toys,$1691.76
+22/07/2026,Food - Condiments,Music,$464.18
+23/02/2026,Outdoor,Shoes,$280.73
+22/07/2026,Food - Produce,Jewelry,$1844.78
+21/02/2026,Outdoor,Movies,$1709.23
+30/03/2026,Kitchen,Games,$1845.33
+13/02/2026,Food - Prepared Foods,Grocery,$47.79
+09/04/2026,Food - Sides,Computers,$1261.48
+08/02/2026,Food - Beverages,Books,$658.51
+08/07/2026,Home Appliances,Electronics,$37.00
+14/04/2026,Food - Beverages,Shoes,$1624.24
+24/07/2026,Food - Condiments,Books,$990.32
+06/08/2026,Automotive,Clothing,$1747.52
+15/02/2026,Food - Spreads,Movies,$1409.96
+19/08/2026,Electronics,Games,$1585.01
+12/07/2026,Food - Snacks,Automotive,$1788.85
+06/06/2026,Garden,Jewelry,$1837.34
+28/04/2026,Food - Bakery,Books,$465.85
+07/07/2026,Kitchen,Home,$405.07
+13/08/2026,Food - Condiments,Clothing,$976.95
+29/06/2026,Pets,Kids,$730.67
+18/05/2026,Art Supplies,Outdoors,$34.75
+02/02/2026,Food - Grains,Outdoors,$1640.34
+02/07/2026,Food - Meat,Movies,$1957.59
+10/04/2026,Food - Beverages,Garden,$1776.82
+01/02/2026,Clothing - Tops,Outdoors,$1828.94
+10/05/2026,Health,Beauty,$672.25
+20/04/2026,Kitchen,Automotive,$1341.00
+08/08/2026,Pets,Toys,$913.79
+06/07/2026,Health,Clothing,$1337.61
+06/03/2026,Office,Computers,$438.24
+02/07/2026,Food - Pasta,Games,$1681.10
+08/08/2026,Automotive,Sports,$1978.90
+15/03/2026,Food - Pasta,Grocery,$381.71
+18/04/2026,Food - Condiments,Jewelry,$618.54
+06/03/2026,Food - Prepared Meals,Jewelry,$364.22
+04/08/2026,Home,Toys,$1138.29
+26/05/2026,Food - Vegetarian,Music,$878.91
+13/07/2026,Pets,Automotive,$465.28
+10/02/2026,Home,Home,$767.89
+28/07/2026,Home,Outdoors,$1152.02
+08/04/2026,Food - Snacks,Grocery,$1976.03
+06/06/2026,Clothing,Computers,$598.82
+23/05/2026,Safety,Health,$1043.43
+30/06/2026,Food - Desserts,Electronics,$1471.66
+19/08/2026,Food - Snacks,Clothing,$1020.72
+05/08/2026,Food - Produce,Electronics,$685.35
+08/02/2026,Fitness,Clothing,$520.55
+30/01/2026,Food - Meat,Jewelry,$45.02
+25/02/2026,Kitchen,Games,$185.84
+22/02/2026,Food - Produce,Health,$1462.06
+11/04/2026,Kitchen,Books,$628.76
+30/03/2026,Food - Dairy,Movies,$391.24
+02/03/2026,Food - Frozen,Garden,$1706.66
+01/02/2026,Food - Condiments,Outdoors,$1786.92
+27/07/2026,Health,Industrial,$99.13
+14/05/2026,Kitchen,Books,$945.42
+11/03/2026,Food - Frozen Desserts,Home,$50.43
+19/07/2026,Food - Baking,Books,$1307.56
+20/02/2026,Food - Beverages,Electronics,$485.40
+20/08/2026,Kitchen,Jewelry,$1928.74
+27/03/2026,Automotive,Baby,$1231.01
+04/05/2026,Food - Household,Industrial,$1981.40
+22/06/2026,Food - Bakery,Tools,$1480.99
+01/03/2026,Outdoor,Health,$900.89
+05/03/2026,Clothing - Pants,Toys,$652.66
+25/04/2026,Garden,Clothing,$17.88
+11/06/2026,Fitness,Electronics,$1707.78
+02/03/2026,Food - Snacks,Garden,$1369.03
+03/07/2026,Food - Snacks,Movies,$408.71
+30/04/2026,Home,Shoes,$1692.05
+06/05/2026,Food - Sides,Movies,$1101.40
+24/06/2026,Food - Condiments,Automotive,$1659.07
+08/05/2026,Food - Fruits,Kids,$1039.39
+22/07/2026,Automotive,Music,$584.92
+28/02/2026,Home,Automotive,$1597.47
+24/08/2026,Kitchen,Jewelry,$173.68
+01/06/2026,Fitness,Clothing,$1398.12
+04/05/2026,Food - Grains,Industrial,$911.68
+17/04/2026,Food - Snacks,Electronics,$1056.06
+23/05/2026,Health,Music,$1049.58
+25/07/2026,Art Supplies,Kids,$503.45
+22/06/2026,Garden,Garden,$1661.94
+17/04/2026,Accessories,Tools,$400.96
+04/04/2026,Food - Frozen Desserts,Kids,$1596.75
+23/05/2026,Pets,Toys,$353.58
+21/02/2026,Health,Computers,$26.84
+19/04/2026,Food - Seafood,Kids,$1361.84
+18/03/2026,Garden,Games,$809.17
+20/07/2026,Food - Cereal,Grocery,$429.00
+23/04/2026,Food - Prepared Foods,Beauty,$484.93
+19/04/2026,Food - Snacks,Kids,$1111.20
+04/08/2026,Food - Frozen Foods,Jewelry,$1920.06
+22/02/2026,Outdoor,Jewelry,$1359.49
+06/02/2026,Kitchen,Kids,$521.98
+11/02/2026,Food - Frozen Food,Beauty,$751.25
+31/01/2026,Food - Prepared Foods,Tools,$1941.62
+13/02/2026,Food - Condiments,Baby,$1770.93
+15/08/2026,Health,Computers,$493.62
+15/05/2026,Food - Frozen,Outdoors,$262.27
+15/03/2026,Pets,Outdoors,$356.83
+03/08/2026,Food - Frozen Foods,Kids,$1661.17
+25/02/2026,Travel,Garden,$1361.64
+28/03/2026,Food - Snacks,Kids,$1665.98
+14/06/2026,Health,Kids,$1954.28
+22/08/2026,Food - Canned Goods,Home,$1973.04
+27/04/2026,Outdoor,Shoes,$930.06
+15/06/2026,Home,Kids,$855.63
+27/03/2026,Pets,Automotive,$1583.31
+03/02/2026,Kitchen,Electronics,$1005.61
+28/02/2026,Kitchen,Games,$225.93
+07/06/2026,Kitchen,Jewelry,$782.61
+22/03/2026,Kitchen,Movies,$1925.46
+20/03/2026,Food - Beverages,Electronics,$872.61
+17/04/2026,Outdoor,Kids,$778.49
+17/04/2026,Food - Snacks,Outdoors,$736.20
+22/03/2026,Food - Spices,Outdoors,$1268.94
+29/05/2026,Food - Meat,Sports,$1676.58
+10/08/2026,Food - Grains,Tools,$1763.22
+05/05/2026,Food - Canned Goods,Grocery,$1488.32
+06/02/2026,Clothing - Accessories,Jewelry,$1614.39
+19/03/2026,Food - Snacks,Baby,$817.03
+01/02/2026,Food - Pasta,Books,$525.37
+04/06/2026,Food - Cooking Essentials,Electronics,$7.37
+13/03/2026,Food - Frozen Foods,Books,$313.81
+20/03/2026,Food - Grocery,Jewelry,$10.61
+30/04/2026,Food - Prepared Foods,Home,$625.84
+12/02/2026,Food - Breakfast,Sports,$304.48
+02/08/2026,Food - Frozen Foods,Books,$1820.96
+25/02/2026,Accessories,Grocery,$1381.36
+26/02/2026,Food - Soups,Baby,$305.70
+06/03/2026,Food - Dairy,Outdoors,$779.99
+25/08/2026,Food - Breakfast,Garden,$1512.13
+14/02/2026,Food - Sauces,Industrial,$56.78
+30/05/2026,Outdoor,Computers,$574.14
+02/05/2026,Pets,Sports,$881.94
+24/03/2026,Food - Canned Goods,Jewelry,$707.38
+09/07/2026,Automotive,Music,$358.13
+19/03/2026,Food - Condiments,Automotive,$1531.71
+07/08/2026,Home,Music,$508.32
+26/03/2026,Storage,Tools,$835.17
+30/05/2026,Outdoor,Kids,$1215.56
+05/05/2026,Pets,Automotive,$1697.59
+25/02/2026,Clothing - Tops,Books,$996.20
+12/08/2026,Bathroom,Grocery,$1098.71
+09/08/2026,Pets,Books,$1538.66
+19/04/2026,Clothing - Bottoms,Health,$1193.34
+17/08/2026,Food - Sides,Grocery,$1985.59
+05/04/2026,Food - Frozen,Garden,$48.48
+10/03/2026,Food - Snacks,Tools,$242.19
+01/08/2026,Automotive,Electronics,$939.63
+22/06/2026,Home,Clothing,$89.35
+16/08/2026,Pets,Jewelry,$873.68
+08/06/2026,Food - Breakfast,Jewelry,$290.10
+21/06/2026,Food - Baking,Sports,$516.65
+17/05/2026,Outdoor,Electronics,$1945.99
+15/07/2026,Food - Prepared Foods,Beauty,$1468.19
+29/04/2026,Health,Home,$897.70
+16/03/2026,Clothing - Bottoms,Home,$1214.69
+15/02/2026,Food - Meat,Tools,$1501.93
+02/02/2026,Food - Snacks,Shoes,$1331.43
+07/04/2026,Food - Canned Soups,Garden,$1939.63
+05/05/2026,Food - Sauces,Movies,$926.68
+24/06/2026,Home,Sports,$1805.30
+08/04/2026,Food - Desserts,Home,$644.60
+29/08/2026,Food - Beverages,Books,$1163.25
+29/06/2026,Food - Snacks,Beauty,$786.97
+19/05/2026,Audio,Automotive,$248.05
+09/06/2026,Art Supplies,Jewelry,$286.88
+20/03/2026,Health,Beauty,$745.27
+20/08/2026,Garden,Toys,$953.24
+25/02/2026,Food - Grains,Beauty,$636.38
+06/04/2026,Food - Snacks,Toys,$336.10
+28/03/2026,Home,Music,$1353.83
+11/06/2026,Home,Computers,$881.78
+24/06/2026,Food - Grains,Electronics,$536.59
+08/02/2026,Food - Produce,Garden,$1604.24
+24/06/2026,Food - Frozen Desserts,Automotive,$1131.67
+14/07/2026,Food - Condiments,Books,$301.34
+10/03/2026,Electronics,Garden,$1117.63
+02/07/2026,Food - Snacks,Tools,$8.13
+15/07/2026,Food - Snacks,Baby,$1404.61
+26/08/2026,Food - Snacks,Garden,$1871.88
+30/03/2026,Fitness,Baby,$1820.52
+11/02/2026,Health,Electronics,$1757.74
+05/04/2026,Food - Spices,Games,$1221.35
+26/08/2026,Kitchen,Outdoors,$1726.11
+08/04/2026,Food - Snacks,Computers,$1894.74
+28/03/2026,Fitness,Beauty,$1318.41
+19/05/2026,Garden,Home,$677.22
+26/04/2026,Outdoor,Automotive,$419.49
+04/05/2026,Electronics,Sports,$1688.46
+07/07/2026,Food - Dairy,Kids,$1063.63
+30/01/2026,Fitness,Sports,$1211.90
+09/07/2026,Outdoor,Computers,$1410.00
+27/06/2026,Garden,Music,$1761.54
+15/07/2026,Pets,Toys,$157.19
+17/05/2026,Food - Seafood,Grocery,$1633.90
+06/03/2026,Food - Bakery,Industrial,$589.54
+05/07/2026,Home,Baby,$573.91
+10/08/2026,Food - Frozen Foods,Tools,$1731.63
+04/02/2026,Food - Salads,Electronics,$1037.43
+11/05/2026,Accessories,Garden,$1038.99
+08/08/2026,Food - Dairy,Automotive,$726.99
+05/04/2026,Food - Condiments,Health,$561.42
+25/03/2026,Food - Beverages,Baby,$1427.55
+21/05/2026,Food - Snacks,Tools,$1120.95
+12/02/2026,Smart Home,Garden,$391.39
+20/02/2026,Food - Frozen Meals,Shoes,$1924.68
+12/04/2026,Food - Prepared Meals,Health,$1001.04
+16/08/2026,Food - Canned Goods,Industrial,$749.41
+26/04/2026,Outdoor,Grocery,$1051.51
+23/08/2026,Clothing - Accessories,Movies,$1694.87
+07/04/2026,Kitchen,Jewelry,$1140.97
+02/05/2026,Food - Dressings,Movies,$218.40
+18/08/2026,Food - Condiments,Garden,$12.41
+01/08/2026,Pets,Games,$1229.51
+15/06/2026,Food - Frozen Foods,Kids,$206.63
+05/03/2026,Books,Baby,$954.56
+21/06/2026,Clothing - Shirts,Shoes,$1747.33
+11/08/2026,Food - Bakery,Shoes,$1721.76
+27/08/2026,Outdoor,Tools,$956.69
+31/05/2026,Food - Canned Goods,Grocery,$1402.42
+27/06/2026,Kitchen,Shoes,$735.96
+09/08/2026,Kitchen,Electronics,$251.94
+18/04/2026,Food - Condiments,Electronics,$1779.71
+05/04/2026,Accessories,Music,$1959.41
+02/02/2026,Food - Sides,Automotive,$1217.27
+10/03/2026,Food - Dairy,Electronics,$1902.07
+16/03/2026,Food - Snacks,Toys,$834.89
+04/07/2026,Food - Snacks,Baby,$1620.67
+06/03/2026,Food - Snacks,Toys,$275.98
+02/05/2026,Food - Snacks,Tools,$856.37
+06/04/2026,Home Appliances,Kids,$207.32
+10/08/2026,Clothing - Shoes,Home,$1764.45
+26/02/2026,Pets,Kids,$117.36
+28/08/2026,Food - Prepared Meals,Computers,$232.03
+29/04/2026,Photography,Outdoors,$1577.51
+25/05/2026,Clothing - Accessories,Games,$1259.81
+10/02/2026,Food - Condiments,Home,$177.63
+07/02/2026,Clothing - Footwear,Music,$1623.05
+21/02/2026,Garden,Garden,$906.92
+11/03/2026,Kitchen,Toys,$778.45
+12/06/2026,Toys,Shoes,$208.81
+16/05/2026,Food - Dairy,Automotive,$859.86
+20/04/2026,Food - Condiments,Games,$1162.20
+14/02/2026,Food - Produce,Beauty,$142.77
+22/05/2026,Food - Prepared Foods,Sports,$1335.80
+27/08/2026,Food - Snacks,Music,$1456.49
+27/05/2026,Pets,Garden,$782.12
+11/05/2026,Audio,Electronics,$236.96
+17/04/2026,Electronics,Games,$1283.87
+30/05/2026,Food - Condiments,Computers,$1642.18
+08/05/2026,Kitchen,Books,$1069.81
+22/04/2026,Clothing - Shirts,Toys,$899.03
+12/04/2026,Outdoor,Grocery,$1195.08
+28/03/2026,Office,Baby,$1872.87
+13/06/2026,Food - Condiments,Electronics,$1503.22
+16/02/2026,Office,Toys,$1326.51
+05/07/2026,Clothing - Footwear,Health,$1774.97
+16/06/2026,Home,Baby,$799.50
+24/08/2026,Home,Grocery,$1007.38
+27/06/2026,Clothing - Jumpsuits,Clothing,$692.15
+24/02/2026,Food - Frozen Desserts,Books,$1696.58
+22/03/2026,Food - Canned Goods,Sports,$1786.93
+14/04/2026,Food - Snacks,Games,$571.44
+12/06/2026,Food - Baking,Computers,$1129.64
+21/08/2026,Clothing - Dresses,Beauty,$91.30
+14/07/2026,Audio,Grocery,$1036.97
+14/04/2026,Kitchen,Clothing,$340.98
+05/06/2026,Pets,Computers,$4.42
+08/06/2026,Food - Frozen Foods,Electronics,$723.89
+16/05/2026,Automotive,Jewelry,$210.84
+29/08/2026,Clothing - Activewear,Tools,$789.42
+17/08/2026,Outdoor,Clothing,$1360.56
+03/07/2026,Food - Bakery,Beauty,$1690.35
+06/06/2026,Food - Frozen Desserts,Jewelry,$84.94
+15/03/2026,Kitchen,Games,$870.52
+06/05/2026,Garden,Games,$264.72
+06/05/2026,Electronics,Electronics,$1589.99
+08/08/2026,Clothing - Shoes,Clothing,$762.57
+12/03/2026,Food - Sauces,Baby,$1773.35
+31/03/2026,Food - Beverages,Music,$1716.96
+03/08/2026,Pets,Kids,$1782.33
+19/05/2026,Food - Canned Soups,Toys,$5.59
+07/03/2026,Food - Salads,Jewelry,$1415.96
+08/08/2026,Wearable Tech,Movies,$109.74
+17/03/2026,Clothing - Shirts,Kids,$1001.35
+24/06/2026,Safety,Baby,$541.44
+22/02/2026,Office,Baby,$1140.22
+22/05/2026,Bathroom,Health,$548.54
+12/08/2026,Food - Nuts,Beauty,$1146.87
+16/03/2026,Kitchen,Games,$1538.47
+07/02/2026,Food - Seafood,Health,$1075.94
+11/05/2026,Outdoor,Tools,$363.70
+22/06/2026,Toys,Health,$1214.50
+21/07/2026,Food - Grocery,Health,$278.09
+26/04/2026,Electronics,Outdoors,$608.85
+15/04/2026,Kitchen,Tools,$752.03
+02/08/2026,Food - Salads,Industrial,$1350.79
+11/08/2026,Kitchen,Automotive,$420.62
+09/04/2026,Food - Produce,Music,$1426.00
+18/06/2026,Home,Tools,$804.31
+04/03/2026,Clothing - Tops,Computers,$1286.86
+09/04/2026,Food - Spices,Tools,$437.06
+27/04/2026,Travel,Outdoors,$16.31
+19/05/2026,Pets,Automotive,$1243.69
+04/03/2026,Crafts,Automotive,$1587.04
+12/05/2026,Clothing - Footwear,Clothing,$1581.59
+18/05/2026,Food - Condiments,Clothing,$1356.54
+11/05/2026,Electronics,Home,$478.32
+04/06/2026,Clothing - Accessories,Books,$507.15
+27/04/2026,Accessories,Garden,$1221.85
+05/08/2026,Food - Snacks,Home,$24.18
+08/02/2026,Accessories,Garden,$1150.58
+13/05/2026,Food - Beverages,Kids,$661.13
+30/01/2026,Toys,Music,$999.09
+30/04/2026,Food - Frozen,Movies,$747.15
+20/04/2026,Food - Snacks,Garden,$307.82
+18/07/2026,Food - Bakery,Industrial,$1677.34
+29/06/2026,Food - Frozen Foods,Baby,$905.72
+09/04/2026,Tools,Jewelry,$850.66
+15/05/2026,Food - Snacks,Beauty,$149.87
+08/07/2026,Food - Snacks,Clothing,$670.93
+06/04/2026,Food - Beverages,Sports,$1910.38
+01/08/2026,Food - Condiments,Garden,$1474.70
+01/05/2026,Clothing - Dresses,Health,$1611.09
+30/05/2026,Outdoor,Electronics,$696.84
+14/06/2026,Food - Frozen Foods,Music,$561.20
+04/07/2026,Clothing - Footwear,Kids,$229.23
+11/07/2026,Kitchen,Baby,$813.15
+07/02/2026,Art Supplies,Jewelry,$1668.11
+12/04/2026,Garden,Beauty,$1560.85
+08/03/2026,Food - Frozen,Electronics,$79.78
+11/05/2026,Toys,Games,$207.48
+30/07/2026,Toys,Tools,$1146.72
+14/06/2026,Pets,Automotive,$1332.02
+23/07/2026,Food - Prepared Meals,Computers,$1934.95
+04/04/2026,Outdoor,Beauty,$782.06
+07/06/2026,Office,Grocery,$468.01
+17/02/2026,Food - Bread,Sports,$1818.11
+14/02/2026,Crafts,Health,$37.08
+16/04/2026,Food - Snacks,Health,$777.66
+10/03/2026,Home,Jewelry,$1807.63
+09/05/2026,Food - Soups,Home,$445.08
+19/05/2026,Food - Bakery,Clothing,$931.82
+23/06/2026,Food - Condiments,Baby,$1207.71
+22/07/2026,Outdoor,Health,$1572.58
+27/08/2026,Fitness,Grocery,$573.12
+25/07/2026,Pets,Grocery,$1132.09
+26/07/2026,Toys,Books,$1148.89
+17/05/2026,Food - Grains,Beauty,$1214.65
+30/01/2026,Clothing - Tops,Sports,$1410.96
+14/02/2026,Kitchen,Kids,$1783.52
+21/04/2026,Kitchen,Music,$936.42
+19/03/2026,Food - Soups,Outdoors,$1519.79
+15/05/2026,Food - Pasta,Beauty,$1428.09
+11/07/2026,Home,Clothing,$107.58
+16/04/2026,Garden,Books,$1750.88
+03/05/2026,Home,Home,$203.19
+11/08/2026,Food - Frozen Meals,Health,$64.06
+08/04/2026,Home Appliances,Outdoors,$238.07
+07/03/2026,Food - Dairy,Music,$1940.14
+10/04/2026,Fitness,Health,$568.17
+04/06/2026,Home,Movies,$904.11
+22/08/2026,Food - Produce,Toys,$624.40
+19/02/2026,Pets,Industrial,$37.58
+16/07/2026,Garden,Garden,$389.50
+05/05/2026,Food - Grains,Garden,$1581.71
+08/03/2026,Food - Oils,Games,$1855.37
+24/05/2026,Food - Bakery,Shoes,$1352.31
+09/04/2026,Art Supplies,Health,$955.02
+09/03/2026,Food - Baking,Books,$1304.86
+26/07/2026,Food - Snacks,Baby,$1929.37
+06/08/2026,Automotive,Baby,$863.80
+29/04/2026,Food - Frozen Foods,Sports,$94.00
+05/05/2026,Food - Condiments,Movies,$1680.92
+12/06/2026,Fitness,Books,$591.99
+24/05/2026,Food - Sauces,Automotive,$1544.21
+09/08/2026,Food - Condiments,Computers,$1638.26
+06/03/2026,Food - Condiments,Toys,$1802.19
+22/08/2026,Food - Sauces,Games,$679.73
+21/08/2026,Food - Bakery,Automotive,$352.30
+28/03/2026,Office,Books,$1383.54
+15/08/2026,Food - Fresh Produce,Beauty,$1297.32
+03/04/2026,Outdoor,Baby,$1613.57
+16/05/2026,Food - Bakery,Grocery,$625.70
+02/07/2026,Home,Health,$1693.86
+03/02/2026,Food - Meat,Jewelry,$205.33
+24/07/2026,Food - Marinades,Garden,$633.03
+30/05/2026,Food - Bakery,Home,$1743.66
+03/05/2026,Clothing - Tops,Health,$1835.74
+31/03/2026,Kitchen,Garden,$221.65
+06/02/2026,Music,Movies,$146.96
+06/06/2026,Food - Prepared Meals,Industrial,$1136.64
+30/03/2026,Food - Pasta,Beauty,$570.16
+10/08/2026,Office,Kids,$954.02
+31/03/2026,Electronics,Tools,$1559.55
+30/07/2026,Home,Shoes,$547.80
+21/07/2026,Home Appliances,Electronics,$1038.72
+27/06/2026,Home Improvement,Sports,$199.17
+09/06/2026,Bicycles,Jewelry,$1511.86
+14/08/2026,Office,Clothing,$954.15
+02/06/2026,Fitness,Kids,$1727.35
+03/06/2026,Food - Health/Protein,Beauty,$261.05
+13/02/2026,Kitchen,Outdoors,$1268.14
+27/07/2026,Outdoor,Kids,$799.92
+17/06/2026,Clothing - Pants,Toys,$350.61
+29/04/2026,Food - Canned Goods,Automotive,$118.45
+07/02/2026,Outdoor,Automotive,$1647.89
+17/05/2026,Health,Sports,$681.75
+01/08/2026,Kitchen,Computers,$509.08
+20/05/2026,Food - Meat,Jewelry,$754.35
+18/03/2026,Food - Snacks,Beauty,$71.07
+10/05/2026,Kitchen,Sports,$995.56
+27/08/2026,Food - Meal Kits,Health,$1347.97
+27/06/2026,Pets,Clothing,$1687.23
+27/08/2026,Food - Canned Goods,Jewelry,$1537.35
+13/08/2026,Garden,Shoes,$671.06
+19/02/2026,Fitness,Toys,$1739.44
+28/06/2026,Food - Cooking Oils,Beauty,$1250.58
+26/03/2026,Food - Vegetables,Jewelry,$570.50
+17/07/2026,Home Appliances,Toys,$1169.50
+17/03/2026,Art Supplies,Games,$1229.19
+26/03/2026,Food - Condiments,Clothing,$176.61
+03/04/2026,Food - Snacks,Kids,$509.20
+07/06/2026,Garden,Baby,$1867.40
+15/04/2026,Food - Breakfast,Outdoors,$1058.19
+28/08/2026,Audio,Health,$387.30
+09/02/2026,Food - Produce,Grocery,$776.38
+17/08/2026,Kitchen,Health,$662.92
+01/04/2026,Health,Outdoors,$1303.80
+19/07/2026,Electronics,Electronics,$1538.71
+05/07/2026,Home,Home,$20.02
+22/07/2026,Food - Grab-and-Go,Computers,$590.06
+26/08/2026,Photography,Automotive,$752.64
+31/01/2026,Food - Meat,Home,$958.04
+14/05/2026,Food - Frozen Desserts,Toys,$1810.69
+08/02/2026,Pets,Health,$1784.39
+27/07/2026,Food - Breakfast,Jewelry,$1587.87
+16/03/2026,Pets,Books,$9.51
+30/04/2026,Food - Canned Goods,Clothing,$1133.73
+03/06/2026,Office,Grocery,$138.54
+11/02/2026,Accessories,Tools,$1137.71
+31/05/2026,Fitness,Electronics,$1316.99
+31/07/2026,Food - Frozen Foods,Home,$185.04
+27/07/2026,Food - Frozen Meals,Garden,$1288.44
+15/08/2026,Books,Industrial,$1428.86
+09/05/2026,Food - Frozen Vegetables,Toys,$932.94
+01/03/2026,Clothing - Shirts,Shoes,$18.82
+01/02/2026,Food - Sauces,Grocery,$1662.92
+05/07/2026,Food - Dairy,Shoes,$1450.96
+10/02/2026,Fitness,Movies,$1287.35
+27/08/2026,Food - Snacks,Industrial,$370.94
+12/02/2026,Food - Soups,Jewelry,$231.49
+01/08/2026,Kitchen,Automotive,$819.27
+20/07/2026,Home,Movies,$1438.62
+10/02/2026,Pets,Movies,$1697.26
+13/08/2026,Food - Grains,Games,$824.06
+05/06/2026,Gaming,Tools,$1163.05
+22/03/2026,Home,Clothing,$1539.69
+07/08/2026,Kitchen,Clothing,$712.22
+17/04/2026,Food - Condiments,Shoes,$322.63
+20/05/2026,Pets,Garden,$143.54
+14/07/2026,Food - Vegetables,Beauty,$1606.44
+08/03/2026,Fitness,Health,$1413.27
+18/08/2026,Food - Cereals,Beauty,$1150.82
+12/02/2026,Kitchen,Health,$1084.00
+12/08/2026,Pets,Garden,$211.23
+05/08/2026,Pets,Electronics,$208.25
+06/08/2026,Outdoor,Books,$667.25
+06/06/2026,Food - Cooking Essentials,Electronics,$1284.61
+08/04/2026,Health,Industrial,$491.06
+24/08/2026,Photography,Music,$851.25
+29/08/2026,Home,Jewelry,$149.64
+28/04/2026,Clothing - Dresses,Toys,$457.77
+27/03/2026,Food - Snacks,Computers,$209.34
+03/04/2026,Food - Condiments,Sports,$1735.06
+26/05/2026,Food - Condiments,Electronics,$1614.14
+19/04/2026,Food - Condiments,Electronics,$189.48
+08/06/2026,Food - Bakery,Books,$289.68
+06/08/2026,Food - Oils & Vinegars,Jewelry,$455.01
+07/04/2026,Food - Baking,Sports,$1325.92
+26/06/2026,Food - Baking,Baby,$1383.83
+12/08/2026,Clothing - Jumpsuits,Games,$985.38
+12/05/2026,Food - Snacks,Home,$29.84
+16/02/2026,Food - Breakfast,Health,$1118.82
+02/03/2026,Food - Frozen Foods,Games,$801.20
+11/06/2026,Food - Breakfast,Automotive,$744.13
+20/03/2026,Food - Snacks,Computers,$1373.80
+11/08/2026,Food - Baked Goods,Garden,$696.61
+10/02/2026,Fitness,Movies,$1766.63
+28/06/2026,Food - Oils & Vinegars,Outdoors,$1787.17
+21/03/2026,Food - Beverages,Automotive,$212.99
+17/07/2026,Food - Grains,Kids,$1705.92
+03/06/2026,Food - Canned Goods,Music,$1082.86
+06/06/2026,Garden,Baby,$532.78
+20/02/2026,Food - Condiments,Grocery,$943.77
+23/06/2026,Electronics,Beauty,$51.54
+12/07/2026,Outdoor,Industrial,$332.20
+13/03/2026,Outdoor,Electronics,$289.31
+30/07/2026,Food - Prepared Meals,Games,$1405.60
+09/02/2026,Pets,Outdoors,$1839.73
+09/05/2026,Fitness,Books,$1568.92
+12/08/2026,Food - Snacks,Beauty,$1832.41
+09/06/2026,Food - Prepared Meals,Clothing,$991.91
+22/03/2026,Food - Breakfast,Sports,$753.00
+24/02/2026,Food - Meat,Toys,$1851.30
+15/07/2026,Toys,Sports,$651.06
+17/04/2026,Clothing - Activewear,Shoes,$1904.29
+26/05/2026,Food - Baking,Baby,$995.04
+13/06/2026,Food - Frozen Foods,Clothing,$183.13
+01/07/2026,Home,Automotive,$1808.54
+31/03/2026,Food - Prepared Foods,Automotive,$1905.38
+21/08/2026,Food - Baking Goods,Baby,$12.44
+27/06/2026,Kitchen,Computers,$1620.46
+11/04/2026,Toys,Health,$878.44
+11/04/2026,Food - Condiments,Games,$1019.90
+22/02/2026,Bicycles,Outdoors,$614.52
+13/03/2026,Food - Bakery,Kids,$210.46
+26/04/2026,Kitchen,Kids,$1343.99
+30/06/2026,Food - Baking,Jewelry,$1586.37
+20/04/2026,Food - Frozen Food,Home,$612.97
+27/03/2026,Audio,Shoes,$500.43
+28/04/2026,Food - Canned Soups,Kids,$111.64
+31/05/2026,Food - Canned Goods,Tools,$1605.53
+15/06/2026,Food - Snacks,Clothing,$398.16
+03/02/2026,Food - Meat,Outdoors,$761.93
+09/02/2026,Kitchen,Outdoors,$1553.74
+03/03/2026,Food - Condiments,Movies,$1991.97
+15/02/2026,Food - Snacks,Home,$330.54
+02/02/2026,Food - Snacks,Toys,$1094.07
+21/06/2026,Clothing - Bags,Toys,$1588.83
+28/07/2026,Kitchen,Outdoors,$890.25
+29/03/2026,Food - Frozen Foods,Books,$579.46
+19/04/2026,Food - Snacks,Automotive,$1772.32
+08/06/2026,Outdoor,Garden,$1308.42
+14/06/2026,Kitchen,Games,$1099.74
+20/05/2026,Outdoor,Tools,$1601.25
+08/03/2026,Clothing - Loungewear,Toys,$1611.71
+31/05/2026,Toys,Home,$1265.86
+16/05/2026,Kitchen,Shoes,$1817.53
+08/05/2026,Food - Baking,Jewelry,$594.66
+03/06/2026,Outdoor,Garden,$1299.16
+11/02/2026,Bathroom,Beauty,$269.98
+18/08/2026,Outdoor,Health,$125.28
+27/06/2026,Home,Games,$235.48
+04/03/2026,Kitchen,Home,$391.88
+04/05/2026,Kitchen,Industrial,$856.03
+17/02/2026,Food - Prepared Foods,Electronics,$656.16
+14/02/2026,Fitness,Jewelry,$882.48
+06/07/2026,Kitchen,Electronics,$963.87
+31/05/2026,Home,Books,$1000.45
+22/05/2026,Food - Frozen Foods,Home,$339.97
+07/06/2026,Food - Meat,Home,$409.81
+25/08/2026,Home,Clothing,$1307.18
+30/06/2026,Pets,Grocery,$1467.23
+09/02/2026,Outdoor,Movies,$451.42
+23/04/2026,Kitchen,Jewelry,$26.88
+04/03/2026,Food - Meat,Sports,$848.52
+08/06/2026,Audio,Electronics,$1959.25
+19/08/2026,Electronics,Health,$230.36
+30/06/2026,Health,Baby,$175.79
+13/08/2026,Food - Dips,Music,$923.05
+04/06/2026,Fitness,Toys,$1841.36
+21/07/2026,Fitness,Home,$1196.44
+10/04/2026,Food - Confectionery,Automotive,$1601.79
+11/02/2026,Fitness,Baby,$295.23
+07/08/2026,Food - Snacks,Grocery,$1567.90
+18/04/2026,Pets,Automotive,$1360.18
+08/03/2026,Accessories,Books,$800.53
+03/07/2026,Clothing - Bottoms,Games,$1233.60
+01/05/2026,Outdoor,Movies,$1554.02
+26/02/2026,Food - Frozen Foods,Music,$1605.73
+04/03/2026,Beauty,Music,$1901.97
+20/04/2026,Fitness,Baby,$765.06
+13/07/2026,Food - Vegetables,Grocery,$1002.62
+20/04/2026,Electronics,Outdoors,$993.12
+17/06/2026,Food - Frozen Meals,Industrial,$1739.66
+07/05/2026,Clothing - Activewear,Jewelry,$1986.63
+14/06/2026,Food - Grocery,Tools,$706.89
+02/06/2026,Kitchen,Outdoors,$383.04
+15/06/2026,Wearable Tech,Garden,$1880.58
+22/08/2026,Travel,Grocery,$1176.10
+13/03/2026,Health,Clothing,$394.20
+01/06/2026,Food - Condiments,Computers,$943.02
+05/07/2026,Food - Prepared Meals,Games,$132.90
+09/04/2026,Kitchen,Grocery,$1542.88
+05/08/2026,Food - Sauces,Health,$816.91
+28/02/2026,Travel,Industrial,$614.38
+02/06/2026,Fitness,Computers,$1922.66
+08/03/2026,Food - Frozen Foods,Clothing,$1833.82
+14/08/2026,Photography,Kids,$538.09
+27/04/2026,Home,Computers,$955.54
+20/04/2026,Food - Pasta,Toys,$1511.03
+24/07/2026,Kitchen,Toys,$1571.75
+25/03/2026,Gaming,Jewelry,$1348.56
+18/02/2026,Home,Grocery,$1819.79
+16/03/2026,Food - Grains,Books,$1879.79
+25/03/2026,Clothing - Shoes,Home,$1335.38
+19/07/2026,Pets,Industrial,$1271.34
+01/03/2026,Home,Baby,$1744.27
+18/04/2026,Food - Beverages,Industrial,$840.78
+17/04/2026,Kitchen,Electronics,$106.84
+27/03/2026,Food - Condiments,Home,$863.96
+21/06/2026,Beauty,Automotive,$721.55
+23/08/2026,Clothing,Jewelry,$677.61
+13/02/2026,Garden,Music,$1947.25
+23/04/2026,Accessories,Automotive,$1376.10
+25/05/2026,Kitchen,Music,$1892.62
+03/03/2026,Home Improvement,Health,$536.73
+03/03/2026,Bathroom,Electronics,$362.61
+13/05/2026,Food - Beverages,Tools,$276.03
+18/03/2026,Kitchen,Tools,$119.71
+28/08/2026,Health,Grocery,$1993.51
+31/05/2026,Food - Snacks,Shoes,$221.98
+04/05/2026,Food - Dips,Grocery,$1940.47
+06/06/2026,Food - Fresh Produce,Beauty,$1915.39
+21/02/2026,Outdoor,Toys,$754.07
+08/08/2026,Food - Snacks,Outdoors,$1675.00
+15/06/2026,Food - Fruits,Music,$321.56
+30/04/2026,Food - Snacks,Electronics,$535.08
+04/03/2026,Art Supplies,Shoes,$1807.66
+29/03/2026,Pets,Books,$855.39
+07/06/2026,Food - Dairy,Tools,$1976.28
+04/03/2026,Food - Prepared Meals,Games,$838.43
+31/05/2026,Food - Prepared Foods,Outdoors,$1046.70
+18/03/2026,Kitchen,Outdoors,$1738.76
+25/08/2026,Clothing - Accessories,Health,$199.18
+28/04/2026,Automotive,Electronics,$429.58
+06/03/2026,Food - Meat,Automotive,$1258.00
+29/08/2026,Outdoor,Music,$284.05
+27/04/2026,Health,Beauty,$1545.20
+22/08/2026,Kitchen,Books,$728.92
+11/06/2026,Food - Condiments,Health,$1492.33
+17/07/2026,Home,Jewelry,$568.13
+31/03/2026,Food - Condiments,Health,$1080.26
+03/04/2026,Food - Condiments,Kids,$1848.39
+29/03/2026,Food - Nuts,Tools,$344.96
+17/04/2026,Kitchen,Jewelry,$1855.03
+26/06/2026,Food - Spices,Books,$1115.61
+20/05/2026,Food - Breakfast,Music,$1563.50
+16/05/2026,Automotive,Grocery,$827.04
+23/04/2026,Clothing - Dresses,Jewelry,$191.54
+26/05/2026,Outdoor,Music,$425.74
+25/05/2026,Accessories,Books,$110.91
+05/02/2026,Pets,Computers,$788.04
+27/08/2026,Clothing - Swimwear,Jewelry,$668.35
+07/07/2026,Bathroom,Movies,$1255.24
+22/08/2026,Tools,Grocery,$1549.12
+14/03/2026,Home,Tools,$1381.78
+24/06/2026,Beauty,Kids,$1801.84
+02/03/2026,Kitchen,Jewelry,$1062.17
+11/04/2026,Toys,Tools,$96.24
+11/08/2026,Food - Sauces,Games,$1795.22
+14/05/2026,Outdoor,Electronics,$450.87
+31/07/2026,Food - Beverages,Movies,$470.56
+12/08/2026,Safety,Garden,$371.08
+18/08/2026,Kitchen,Electronics,$1269.68
+20/06/2026,Fitness,Computers,$1745.89
+09/07/2026,Kitchen,Clothing,$1309.87
+11/03/2026,Outdoor,Grocery,$1589.66
+20/07/2026,Food - Produce,Games,$155.66
+25/03/2026,Health,Jewelry,$1553.45
+20/05/2026,Home,Sports,$1670.41
+08/06/2026,Clothing - Tops,Kids,$796.53
+19/04/2026,Clothing - Outerwear,Automotive,$1060.52
+09/04/2026,Clothing - Outerwear,Kids,$1387.23
+31/05/2026,Health,Shoes,$1891.71
+01/03/2026,Food - Snacks,Kids,$669.56
+30/05/2026,Health,Health,$260.94
+10/06/2026,Food - Soups,Books,$122.91
+06/08/2026,Food - Canned Goods,Electronics,$1384.39
+25/03/2026,Kitchen,Clothing,$333.78
+19/07/2026,Food - Condiments,Sports,$895.41
+03/07/2026,Food - Breakfast,Beauty,$478.89
+02/06/2026,Food - Meats,Games,$92.47
+29/07/2026,Food - Condiments,Automotive,$567.67
+11/02/2026,Toys,Kids,$807.35
+05/05/2026,Food - Beverages,Garden,$1118.36
+02/04/2026,Food - Condiments,Electronics,$219.23
+17/07/2026,Kitchen,Sports,$1276.61
+30/05/2026,Food - Condiments,Kids,$1537.18
+02/05/2026,Food - Frozen Foods,Sports,$1938.37
+10/05/2026,Automotive,Health,$311.73
+06/02/2026,Food - Produce,Clothing,$918.99
+25/02/2026,Kitchen,Kids,$45.49
+12/02/2026,Food - Dairy Alternatives,Outdoors,$1855.74
+27/06/2026,Clothing,Games,$146.97
+29/04/2026,Food - Grab-and-Go,Toys,$406.85
+08/05/2026,Home Appliances,Jewelry,$977.71
+16/03/2026,Garden,Tools,$636.12
+06/07/2026,Pets,Sports,$457.45
+25/03/2026,Food - Pasta,Sports,$15.68
+28/02/2026,Food - Produce,Garden,$1488.68
+03/02/2026,Food - Snacks,Computers,$1077.40
+08/05/2026,Kitchen,Movies,$1400.97
+17/04/2026,Food - Spices,Toys,$1350.92
+10/03/2026,Food - Produce,Shoes,$1816.69
+18/07/2026,Food - Dips,Jewelry,$470.57
+09/08/2026,Smart Home,Computers,$1208.93
+15/06/2026,Food - Condiments,Clothing,$927.88
+26/08/2026,Beauty,Toys,$1069.28
+12/05/2026,Food - Bakery,Computers,$750.15
+02/08/2026,Electronics,Movies,$1524.28
+18/06/2026,Kitchen,Books,$1620.55
+22/07/2026,Food - Frozen Desserts,Garden,$665.19
+08/07/2026,Fitness,Movies,$1780.62
+08/06/2026,Food - Grains,Grocery,$818.72
+28/08/2026,Food - Frozen Vegetables,Books,$1779.41
+23/05/2026,Food - Meat,Toys,$1992.52
+18/07/2026,Food - Meal Kits,Computers,$713.68
+01/05/2026,Pets,Health,$714.81
+30/03/2026,Food - Grains,Health,$1169.74
+20/07/2026,Clothing - Footwear,Electronics,$823.94
+01/05/2026,Food - Produce,Sports,$1973.03
+17/02/2026,Electronics,Kids,$621.72
+18/08/2026,Home,Baby,$1367.92
+01/04/2026,Food - Snacks,Shoes,$1647.32
+24/05/2026,Food - Freezer,Kids,$658.27
+26/03/2026,Home,Books,$1377.66
+04/02/2026,Kitchen,Kids,$591.23
+22/05/2026,Food - Canned Goods,Home,$1130.41
+16/08/2026,Kitchen,Beauty,$35.80
+15/07/2026,Pets,Kids,$498.86
+12/08/2026,Food - Dairy,Shoes,$983.06
+29/07/2026,Food - Snacks,Toys,$447.61
+07/05/2026,Food - Bakery,Automotive,$584.60
+29/03/2026,Home,Music,$1526.91
+25/07/2026,Food,Electronics,$1821.19
+27/02/2026,Food - Condiments,Music,$1138.37
+27/08/2026,Food - Pasta,Music,$1093.47
+21/04/2026,Food - Condiments,Outdoors,$304.78
+21/03/2026,Fitness,Outdoors,$675.77
+29/03/2026,Food - Baking,Outdoors,$1971.52
+12/02/2026,Home,Books,$973.07
+24/06/2026,Office,Garden,$1914.61
+19/02/2026,Home,Books,$743.05
+18/06/2026,Kitchen,Sports,$1849.96
+22/03/2026,Automotive,Beauty,$409.66
+01/03/2026,Pets,Home,$1838.89
+20/07/2026,Kitchen,Clothing,$1827.12
+18/08/2026,Kitchen,Electronics,$724.28
+18/02/2026,Toys,Music,$148.95
+22/07/2026,Computers,Jewelry,$1458.91
+08/06/2026,Pets,Clothing,$349.36
+11/04/2026,Fitness,Toys,$1553.99
+11/05/2026,Food - Condiments,Automotive,$1979.47
+21/08/2026,Pets,Games,$129.21
+31/07/2026,Food - Frozen Foods,Music,$1850.77
+21/05/2026,Home Appliances,Baby,$297.19
+22/07/2026,Clothing - Accessories,Shoes,$332.35
+27/06/2026,Garden,Electronics,$1182.77
+20/02/2026,Food - Baking,Home,$1024.96
+08/02/2026,Home Security,Health,$1426.45
+04/07/2026,Food - Snacks,Toys,$1687.08
+18/06/2026,Food - Condiments,Kids,$1445.11
+10/07/2026,Food - Canned Goods,Movies,$1200.51
+22/06/2026,Food - Frozen Desserts,Music,$829.11
+13/07/2026,Fitness,Beauty,$1640.67
+04/04/2026,Food - Prepared Foods,Outdoors,$1222.42
+07/03/2026,Wearable Tech,Industrial,$1931.60
+31/03/2026,Food - Salads,Jewelry,$275.77
+29/04/2026,Kitchen,Clothing,$1112.28
+09/04/2026,Food - Snacks,Industrial,$1255.61
+25/04/2026,Food - Baked Goods,Garden,$1041.43
+01/05/2026,Fitness,Kids,$558.41
+01/04/2026,Kitchen,Grocery,$1642.34
+21/04/2026,Outdoor,Clothing,$560.51
+23/03/2026,Food - Canned Goods,Grocery,$10.94
+24/02/2026,Food - Bakery,Games,$511.03
+23/05/2026,Fitness,Outdoors,$177.91
+01/02/2026,Food - Frozen Food,Games,$423.74
+20/08/2026,Electronics,Industrial,$1373.10
+22/03/2026,Outdoor,Computers,$1908.24
+31/07/2026,Kitchen,Baby,$1389.65
+14/02/2026,Kitchen,Games,$1517.21
+29/08/2026,Outdoor,Games,$1859.28
+28/07/2026,Photography,Computers,$70.82
+12/02/2026,Clothing - Outerwear,Music,$1429.23
+03/03/2026,Smart Home,Home,$1689.54
+21/03/2026,Automotive,Sports,$383.58
+08/02/2026,Outdoor,Sports,$1512.77
+27/06/2026,Safety,Outdoors,$1986.24
+20/06/2026,Food - Canned Goods,Home,$347.98
+03/04/2026,Outdoor,Computers,$97.28
+12/08/2026,Fitness,Outdoors,$800.77
+05/03/2026,Home,Jewelry,$1300.76
+06/03/2026,Food - Soups,Automotive,$1575.41
+13/07/2026,Home,Music,$1450.24
+16/06/2026,Outdoor,Automotive,$534.44
